@@ -1,0 +1,11 @@
+﻿# Claude Code local settings (per-user, no commit)
+.claude/settings.local.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
